@@ -34,9 +34,9 @@ const Home = () => {
             <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-4">
               PathFinder – <br />
               <span className="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 bg-clip-text text-transparent font-extrabold">
-                Your Mentor for Skills,
+                Your Mentor for College,
               </span>{" "}
-              Jobs & Growth
+              Skills, Jobs & Growth
             </h1>
             <p className="text-gray-300 text-lg mb-6">
               Personalized Roadmaps, Resume Help, Courses & Jobs – All in One
