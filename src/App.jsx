@@ -6,6 +6,7 @@ import Footer from "./components/Footer";
 import ChatWidget from "./components/ChatWidget";
 
 import Home from "./pages/Home";
+import College from "./pages/College";
 import MockInterview from "./pages/MockInterview.jsx";
 import Courses from "./pages/Courses.jsx";
 import ResumeGuide from "./pages/ResumeGuide.jsx";
@@ -43,6 +44,7 @@ function App() {
             <Route path="/mock-interview" element={<MockInterview />} />
             <Route path="/chattapp" element={<ChattApp />} />
             <Route path="/hack" element={<Hack />} />
+            <Route path="/college" element={<College />} />
           </Routes>
 
           <ChatWidget />

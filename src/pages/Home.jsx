@@ -3,11 +3,14 @@ import heroImage from "../assets/hero.webp";
 import { Link } from "react-router-dom";
 import {
   FaCompass,      // Career Guidance
-  FaBookOpen,         // Resources
+  FaBookOpen,     // Resources
   FaFileAlt,      // Resume Analyzer
   FaTrophy,       // Hackathon Tracker
   FaComments,     // Mock Interviews
   FaBriefcase,    // Internships & Jobs
+  FaUniversity,   // Scholarships
+  FaQuestionCircle, // Quizzes
+  FaMoneyCheckAlt // Loan Provider
 } from "react-icons/fa";
 import { useState } from "react";
 import AuthModal from "../components/AuthModal";
@@ -29,7 +32,7 @@ const Home = () => {
           {/* Left Text */}
           <div className="flex-1 text-white min-w-[300px]">
             <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-4">
-              Career-Sarthi – <br />
+              PathFinder – <br />
               <span className="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 bg-clip-text text-transparent font-extrabold">
                 Your Mentor for Skills,
               </span>{" "}
@@ -159,6 +162,43 @@ const Home = () => {
                 </h3>
                 <p className="text-gray-300">
                   Find personalized internships and jobs based on your skills.
+                </p>
+              </div>
+            </Link>
+
+            {/* Scholarships */}
+            <Link to="/scholarships">
+              <div className="bg-[#1a103d] p-8 rounded-xl text-center shadow-lg transition-transform duration-300 hover:-translate-y-2 hover:bg-gradient-to-r hover:from-indigo-500 hover:to-pink-500 cursor-pointer h-full flex flex-col justify-between">
+                <FaUniversity className="text-4xl mx-auto text-white-400" />
+                <h3 className="text-xl font-semibold mt-4 mb-2">
+                  Scholarships
+                </h3>
+                <p className="text-gray-300">
+                  Explore national & international scholarships to fund your education.
+                </p>
+              </div>
+            </Link>
+
+            {/* Quizzes */}
+            <Link to="/quizzes">
+              <div className="bg-[#1a103d] p-8 rounded-xl text-center shadow-lg transition-transform duration-300 hover:-translate-y-2 hover:bg-gradient-to-r hover:from-indigo-500 hover:to-pink-500 cursor-pointer h-full flex flex-col justify-between">
+                <FaQuestionCircle className="text-4xl mx-auto text-white-400" />
+                <h3 className="text-xl font-semibold mt-4 mb-2">Examinations</h3>
+                <p className="text-gray-300">
+                  Test your knowledge with skill-based quizzes & challenges.
+                </p>
+              </div>
+            </Link>
+
+            {/* Loan Provider */}
+            <Link to="/loan-provider">
+              <div className="bg-[#1a103d] p-8 rounded-xl text-center shadow-lg transition-transform duration-300 hover:-translate-y-2 hover:bg-gradient-to-r hover:from-indigo-500 hover:to-pink-500 cursor-pointer h-full flex flex-col justify-between">
+                <FaMoneyCheckAlt className="text-4xl mx-auto text-white-400" />
+                <h3 className="text-xl font-semibold mt-4 mb-2">
+                  Loan Provider
+                </h3>
+                <p className="text-gray-300">
+                  Get details about student education loan providers and options.
                 </p>
               </div>
             </Link>

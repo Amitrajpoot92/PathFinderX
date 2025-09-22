@@ -1,4 +1,4 @@
- import { useState } from "react";
+import { useState } from "react";
 import { NavLink } from "react-router-dom";
 import { FiMenu, FiX } from "react-icons/fi";
 import AuthModal from "./AuthModal";
@@ -17,7 +17,7 @@ const NavbarMain = () => {
         style={{ fontFamily: "Orbitron, sans-serif" }}
       >
         <div className="text-xl md:text-2xl font-medium tracking-wider uppercase">
-          Career-Sarthi
+          PathFinder
         </div>
 
         {/* Mobile menu */}
@@ -36,11 +36,14 @@ const NavbarMain = () => {
           <NavLink to="/" onClick={closeMenu}>
             Home
           </NavLink>
+          <NavLink to="/college" onClick={closeMenu}>
+            College
+          </NavLink>
           <NavLink to="/resume-guidance" onClick={closeMenu}>
             Resume Guidance
           </NavLink>
           <NavLink to="/courses" onClick={closeMenu}>
-             Resources
+            Resources
           </NavLink>
           <NavLink to="/mock-interview" onClick={closeMenu}>
             Mock Interview
@@ -48,6 +51,7 @@ const NavbarMain = () => {
           <NavLink to="/internships-jobs" onClick={closeMenu}>
             Internship/Jobs
           </NavLink>
+          
 
           <button
             onClick={() => setAuthOpen(true)}

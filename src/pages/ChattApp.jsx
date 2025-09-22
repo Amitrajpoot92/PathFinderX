@@ -35,7 +35,7 @@ function saveSessions(sessions) {
 }
 
 export default function ChattApp({
-  backendUrl = import.meta.env.VITE_BACKEND_URL || "https://backend-api-67ei.onrender.com",
+  backendUrl = import.meta.env.VITE_BACKEND_URL || "https://career-advisor-chatbot-5ifz.onrender.com",
 }) {
   const [sessions, setSessions] = useState(loadSessions());
   const [currentSession, setCurrentSession] = useState(

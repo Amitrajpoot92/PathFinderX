@@ -12,7 +12,7 @@ export default function Footer() {
         {/* Brand & Mission */}
         <div className="flex flex-col gap-4">
           <h2 className="text-3xl font-extrabold bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 bg-clip-text text-transparent"> 
-            Career-Sarthi
+            PathFinder
           </h2>
           <p className="text-gray-400 text-sm leading-relaxed">
             🌟 Your all-in-one mentor for skills, courses, resumes, internships, and career growth.
@@ -59,32 +59,29 @@ export default function Footer() {
             <li className="flex items-center gap-2">
               <Mail size={18} className="text-pink-400" />
               <a
-                 
                 className="hover:text-pink-500 transition-colors"
               >
-                info@Career-Sarthi.com
+                info@PathFinder.com
               </a>
             </li>
             <li className="flex items-center gap-2">
               <Twitter size={18} className="text-sky-400" />
               <a
-                 
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-sky-400 transition-colors"
               >
-                @Career-Sarthi
+                @PathFinder
               </a>
             </li>
             <li className="flex items-center gap-2">
               <Linkedin size={18} className="text-blue-500" />
               <a
-                 
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-blue-400 transition-colors"
               >
-                Career-Sarthi
+                PathFinder
               </a>
             </li>
           </ul>
@@ -96,7 +93,7 @@ export default function Footer() {
 
       {/* Bottom Section */}
       <div className="w-full text-center text-gray-500 text-sm py-6">
-        &copy; {new Date().getFullYear()} Career-Sarthi. All rights reserved.
+        &copy; {new Date().getFullYear()} PathFinder. All rights reserved.
       </div>
     </footer>
   );
